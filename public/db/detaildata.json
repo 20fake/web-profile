@@ -3,7 +3,12 @@
         "id" : 1,
         "title" : "Legal Document Management System",
         "description" : "Website Legal Bosowa Transportation Dibuat dengan Menggunakan Laravel Vite",
-        "srccode" : ""
+        "srccode" : "",
+        "images" : [
+            "/projects/ldms/ldms_1.png",
+            "/projects/ldms/ldms_2.png",
+            "/projects/ldms/ldms_3.png"
+        ]
     },
     {
         "id" : 2,
@@ -20,7 +25,11 @@
         "id" : 3,
         "title" : "Website Lowongan Pekerjaan React JS",
         "description" : "Website mencari lowongan pekerjaan dibuat dengan menggunakan React JS dan Tailwind CSS",
-        "srccode" : "https://github.com/20fake/websitejobvacancies"
+        "srccode" : "https://github.com/20fake/websitejobvacancies",
+        "images" : [
+            "/projects/webjobvacancies/webjobvacancies.png",
+            "/projects/webjobvacancies/webjobvacancies_2.png"
+        ]
     },
     {
         "id" : 5,
