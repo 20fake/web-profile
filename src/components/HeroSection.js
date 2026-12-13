@@ -7,7 +7,7 @@ import { IconContext } from "react-icons";
 
 const HeroSection = () => {
   const [text] = useTypewriter({
-    words: ["Front End Developer, Graphic Designer"],
+    words: ["Full Stack Web Developer", "Vibe Coder"],
     loop: 3,
     typeSpeed: 40,
     deleteSpeed: 40,
@@ -29,7 +29,7 @@ const HeroSection = () => {
               </p>
 
               <h1 className="text-white lg:text-left text-center font-sans font-normal text-md md:text-3xl">
-                Working as <span>{text}</span>
+                Currently Working as <span>{text}</span>
                 <Cursor />
               </h1>
 
