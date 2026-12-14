@@ -32,27 +32,15 @@
         ]
     },
     {
+        "id" : 4,
+        "title" : "Aplikasi Virtual Assistant untuk Lansia",
+        "description" : "Aplikasi android berbasis python untuk membantu lansia mengingatkan kegiatan sehari-hari",
+        "srccode" : "https://github.com/20fake/python-kivy-lansia"
+    },
+    {
         "id" : 5,
         "title" : "Aplikasi Alarm berbasis Android dengan Python",
         "description" : "Aplikasi alarm android berbasis bahasa pemrograman python menggunakan library kivy dan kivymd",
         "srccode" : "https://github.com/20fake/kivy-simple-alarm"
-    },
-    {
-        "id" : 6,
-        "title" : "Aplikasi Virtual Assistant untuk Lansia",
-        "description" : "Aplikasi android berbasis python untuk membantu lansia mengingatkan kegiatan sehari-hari",
-        "srccode" : "https://github.com/20fake/python-kivy-lansia"
-    },
-    {
-        "id" : 7,
-        "title" : "Aplikasi Alarm berbasis Android dengan Python",
-        "description" : "Aplikasi alarm android berbasis bahasa pemrograman python menggunakan library kivy dan kivymd",
-        "srccode" : "https://github.com/20fake/kivy-simple-alarm"
-    },
-    {
-        "id" : 8,
-        "title" : "Aplikasi Virtual Assistant untuk Lansia",
-        "description" : "Aplikasi android berbasis python untuk membantu lansia mengingatkan kegiatan sehari-hari",
-        "srccode" : "https://github.com/20fake/python-kivy-lansia"
     }
 ]
