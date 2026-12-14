@@ -56,7 +56,7 @@ const ProjectDetails = () => {
         }[status];
 
         return (
-            <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-gray-900 px-6 text-center text-white">
+            <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-gray-50 px-6 text-center text-gray-900 dark:bg-gray-900 dark:text-white">
                 <p role={status === "error" ? "alert" : undefined}>{message}</p>
                 {backLink}
             </main>
@@ -69,7 +69,7 @@ const ProjectDetails = () => {
     const slides = images.length > 0 ? images : [null];
 
     return (
-        <main className="min-h-screen bg-gray-900 px-6 py-10 text-white">
+        <main className="min-h-screen bg-gray-50 px-6 py-10 text-gray-900 dark:bg-gray-900 dark:text-white">
             <div className="mx-auto max-w-5xl">
                 <div className="mb-8">{backLink}</div>
                 <h1 className="mb-8 text-3xl font-bold md:text-4xl">
@@ -80,7 +80,7 @@ const ProjectDetails = () => {
                     aria-roledescription="carousel"
                     className="mb-8"
                 >
-                    <div className="relative overflow-hidden rounded-lg bg-gray-800">
+                    <div className="relative overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
                         <div
                             id="project-image-carousel"
                             className="flex transition-transform duration-500 ease-in-out"
@@ -148,7 +148,7 @@ const ProjectDetails = () => {
                     <h2 id="project-description" className="mb-3 text-xl font-semibold">
                         Description
                     </h2>
-                    <p className="whitespace-pre-line leading-relaxed text-gray-300">
+                    <p className="whitespace-pre-line leading-relaxed text-gray-700 dark:text-gray-300">
                         {project.description}
                     </p>
                 </section>

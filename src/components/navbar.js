@@ -1,48 +1,53 @@
 import React from "react";
 import { HashLink as Link } from "react-router-hash-link";
-import ReactWhatsapp from "react-whatsapp";
+import { FaMoon, FaSun } from "react-icons/fa";
 
-const Navbar = () => {
+const Navbar = ({ isDarkMode, onToggleTheme }) => {
 
     const resume = "https://drive.google.com/file/d/15Cy01wMETv5EMunPVMNvQYdapAiabaxL/view?usp=sharing"
 
     return (
         <div>
-            <nav className="backdrop-filter backdrop-blur-lg bg-opacity-30 fixed w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
+            <nav className="fixed top-0 z-20 w-full border-b border-gray-200 bg-white/80 backdrop-blur-lg dark:border-gray-700 dark:bg-gray-900/80">
                 <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
                     <div>
-                        <a href="/" className="text-white font-sans font-medium hover:text-blue-500">
+                        <a href="/" className="font-sans font-medium text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-blue-400">
                             fathurstudio
                         </a>
                     </div>
-                    <div className="justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
-                        <ul className="flex flex-col items-center p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:border-gray-700">
+                    <div className="flex items-center gap-3 md:order-1">
+                        <ul className="flex items-center gap-2 font-medium md:gap-6">
                             <li>
                                 <Link to="#home" smooth>
-                                    <span className="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Home</span>
+                                    <span className="rounded px-1 py-2 text-sm text-gray-700 hover:text-blue-700 dark:text-gray-200 dark:hover:text-blue-400 md:text-base">Home</span>
                                 </Link>
                             </li>
                             <li>
                                 <Link to="#about" smooth>
-                                    <span className="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</span>
+                                    <span className="rounded px-1 py-2 text-sm text-gray-700 hover:text-blue-700 dark:text-gray-200 dark:hover:text-blue-400 md:text-base">About</span>
                                 </Link>
                             </li>
                             <li>
                                 <Link to="#projects" smooth>
-                                    <span className="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Projects</span>
+                                    <span className="rounded px-1 py-2 text-sm text-gray-700 hover:text-blue-700 dark:text-gray-200 dark:hover:text-blue-400 md:text-base">Projects</span>
                                 </Link>
                             </li>
                             <li>
-                                <div>
-                                    <ReactWhatsapp number="62-853-4200-0534" message="Halo, dengan fathurstudio?" className="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"><span>Contact</span></ReactWhatsapp>
-                                </div>
-                            </li>
-                            <li>
-                                <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
-                                    <Link to={resume} target="_blank" rel="noreferrer" className="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Resume</Link>
-                                </div>
+                                <Link to="#contact" smooth>
+                                    <span className="rounded px-1 py-2 text-sm text-gray-700 hover:text-blue-700 dark:text-gray-200 dark:hover:text-blue-400 md:text-base">Contact</span>
+                                </Link>
                             </li>
                         </ul>
+                        <button
+                            type="button"
+                            onClick={onToggleTheme}
+                            aria-label={`Switch to ${isDarkMode ? "light" : "dark"} mode`}
+                            title={`Switch to ${isDarkMode ? "light" : "dark"} mode`}
+                            className="rounded-lg p-2 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-gray-200 dark:hover:bg-gray-800"
+                        >
+                            {isDarkMode ? <FaSun aria-hidden="true" /> : <FaMoon aria-hidden="true" />}
+                        </button>
+                        <Link to={resume} target="_blank" rel="noreferrer" className="rounded-lg bg-blue-700 px-3 py-2 text-sm font-medium text-white hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Resume</Link>
                     </div>
                 </div>
             </nav>

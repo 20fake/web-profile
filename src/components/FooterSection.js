@@ -3,8 +3,8 @@ import React from 'react'
 const FooterSection = () => {
     return (
         <>
-            <section className="bg-gray-900 h-max flex flex-col" id="footer">
-                <footer className="bg-white rounded-lg shadow m-4 dark:bg-gray-800">
+            <section className="flex h-max flex-col bg-gray-50 dark:bg-gray-900" id="footer">
+                <footer className="m-4 rounded-lg bg-gray-100 shadow dark:bg-gray-800">
                     <div className="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
                         <span className="text-sm text-gray-500 sm:text-center dark:text-gray-400">
                             © 2023{" "}

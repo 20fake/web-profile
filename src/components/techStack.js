@@ -19,9 +19,9 @@ const TechStack = () => {
 
     return (
         <>
-            <section className="h-60 md:h-80 lg:h-96 flex bg-gray-900 items-center justify-center">
+            <section className="flex h-60 items-center justify-center bg-gray-50 dark:bg-gray-900 md:h-80 lg:h-96">
                 <div className="flex flex-col w-full items-center justify-center">
-                    <h1 className="text-white font-bold text-3xl mb-5 md:mt-0 md:mb-10">
+                    <h1 className="mb-5 text-3xl font-bold text-gray-900 dark:text-white md:mt-0 md:mb-10">
                         {text} <Cursor />
                     </h1>
                     <div className="flex w-full flex-wrap items-center justify-center mt-5">

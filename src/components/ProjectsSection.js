@@ -66,14 +66,14 @@ const ProjectsSection = () => {
 
     return (
         <>
-            <section className="bg-gray-900 h-max lg:h-screen justify-center flex flex-col" id="projects">
+            <section className="flex h-max flex-col justify-center bg-gray-50 dark:bg-gray-900 lg:h-screen" id="projects">
                 <div className="flex flex-col items-center justify-center mt-10">
                     <div className="mb-5 md:mb-0">
-                        <h1 className="text-white font-bold text-3xl md:mt-0 md:mb-5">
+                        <h1 className="text-3xl font-bold text-gray-900 dark:text-white md:mt-0 md:mb-5">
                             {text}
                         </h1>
                     </div>
-                    <p className="text-gray-400 text-sm md:text-lg lg:text-xl">This is my past work, including my bootcamp, task, etc.</p>
+                    <p className="text-sm text-gray-600 dark:text-gray-400 md:text-lg lg:text-xl">This is my past work, including my bootcamp, task, etc.</p>
                 </div>
                 <div className="flex items-center justify-center mt-10 mb-10">
                     <div className="w-72 md:w-10/12 md:max-w-4xl">
@@ -88,17 +88,17 @@ const ProjectsSection = () => {
 
                                     return (
                                         <div key={item.id}>
-                                            <article className="h-full overflow-hidden rounded-lg border border-gray-700 bg-gray-800 shadow">
+                                            <article className="h-full overflow-hidden rounded-lg border border-gray-200 bg-white shadow dark:border-gray-700 dark:bg-gray-800">
                                                 <ProjectImage
                                                     src={images[0]}
                                                     alt={`${item.title} project preview`}
                                                     className="h-40 w-full object-cover"
                                                 />
                                                 <div className="p-4">
-                                                    <h2 className="mb-2 h-14 overflow-hidden font-semibold text-white">
+                                                    <h2 className="mb-2 h-14 overflow-hidden font-semibold text-gray-900 dark:text-white">
                                                         {item.title}
                                                     </h2>
-                                                    <p className="mb-4 h-20 overflow-hidden text-sm text-gray-400">
+                                                    <p className="mb-4 h-20 overflow-hidden text-sm text-gray-600 dark:text-gray-400">
                                                         {item.description}
                                                     </p>
                                                     <Link

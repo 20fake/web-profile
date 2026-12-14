@@ -16,14 +16,14 @@ const AboutSection = () => {
 
     return (
         <>
-            <section className="bg-gray-900 h-screen" id="about" >
+            <section className="h-screen bg-gray-50 dark:bg-gray-900" id="about" >
                 <div className="h-screen flex flex-col items-center justify-center">
-                    <h1 className="text-white font-bold text-3xl mb-5 md:mt-0 md:mb-10">
+                    <h1 className="mb-5 text-3xl font-bold text-gray-900 dark:text-white md:mt-0 md:mb-10">
                         {text}<Cursor />
                     </h1>
                     <div className="gap-16 items-center justify-center px-4 mx-5 md:mx-14 max-w-screen-xl lg:grid lg:grid-cols-2 lg:px-6">
                         <div className="text-gray-500 sm:text-lg dark:text-gray-400">
-                            <h2 className="mb-4 text-2xl md:text-3xl tracking-tight font-bold text-gray-900 dark:text-white">You can call me Fathur</h2>
+                            <h2 className="mb-4 text-2xl font-bold tracking-tight text-gray-900 dark:text-white md:text-3xl">You can call me Fathur</h2>
                             <p className="mb-2 md:mb-4">Fresh Graduate from Computer and Network Engineering, Politeknik Negeri Ujung Pandang, 2022. Have many various organizational experience on Major Student Organization level and Polytechnic Student Organization level.</p> <p>Actively studying about digital or IT fields by joining online bootcamp, online course, and sertification. Can handle front end web development, logo design, graphic design. Currently working as a Freelancer.</p>
                         </div>
 

@@ -14,26 +14,26 @@ const HeroSection = () => {
   });
 
   return (
-    <section className="bg-gray-900 h-screen" id="home">
+    <section className="h-screen bg-gray-50 dark:bg-gray-900" id="home">
       <div className="h-screen flex flex-col">
         <div className="h-screen flex flex-col lg:flex-row items-center justify-center lg:justify-around mt-5 mx-5 lg:mx-40">
           {/* Left content */}
           <div className="flex flex-col items-center justify-center mt-10 lg:mt-20">
             <div>
-              <h1 className="text-slate-400 lg:text-left text-center font-sans text-lg md:text-2xl">
+              <h1 className="text-center font-sans text-lg text-slate-600 dark:text-slate-400 md:text-2xl lg:text-left">
                 Welcome! My name is
               </h1>
 
-              <p className="text-white lg:text-left text-center font-bold text-2xl md:text-5xl">
+              <p               className="text-center text-2xl font-bold text-gray-900 dark:text-white md:text-5xl lg:text-left">
                 Muhammad Fathurrahman
               </p>
 
-              <h1 className="text-white lg:text-left text-center font-sans font-normal text-md md:text-3xl">
+              <h1 className="text-center font-sans text-base font-normal text-gray-900 dark:text-white md:text-3xl lg:text-left">
                 Currently Working as <span>{text}</span>
                 <Cursor />
               </h1>
 
-              <p className="text-slate-400 mt-2 text-center lg:text-left">
+              <p className="mt-2 text-center text-slate-600 dark:text-slate-400 lg:text-left">
                 <i>"Ku Alleangi Tallanga Na Toalia"</i>
               </p>
 
